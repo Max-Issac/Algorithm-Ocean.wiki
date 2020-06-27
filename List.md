@@ -55,9 +55,10 @@ fast 初始化为 head,则中点在 slow
     }
 ```
 - palindrome linked list
-很多场景都是几个典型linked list的算法叠加解题
+
 
 # 典型linked list算法
+很多场景都是几个典型linked list的算法叠加解题
 - reverse（）
 - merge（）
 - findMiddle（）
