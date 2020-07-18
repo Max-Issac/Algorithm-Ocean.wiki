@@ -9,6 +9,32 @@
 #找range
 
 这类题目咋看上去不是bs，但是他们的共同点是结果都在一个范围，并且要一个个试是否满足条件，那就可以用bs
+
+模板
+```
+    public int minEatingSpeed(int[] piles, int H) {
+
+        // Find the range
+        int sum = 0, max = Integer.MIN_VALUE;
+        for (int p : piles) {
+            sum += p;
+            max = Math.max(max, p);
+        }
+        
+        // Use the range to find the answer. 
+        int l = Math.max(1, sum/H), r = max;
+        while (l < r) {
+            int m = (l + r) / 2, total = 0;
+            for (int p : piles) 
+                total += (p+m-1)/m;
+            if (total > H) 
+                l = m + 1; 
+            else 
+                r = m;
+        }
+        return l;
+    }
+```
 * [find-the-smallest-divisor-given-a-threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/submissions/)
 * [koko-eating-bananas](https://leetcode.com/problems/koko-eating-bananas/)
 * [capacity-to-ship-packages-within-d-days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/discuss/256729/javacpython-binary-search/351188?page=3)
