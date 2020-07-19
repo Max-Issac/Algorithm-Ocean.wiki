@@ -40,3 +40,4 @@
 * [capacity-to-ship-packages-within-d-days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/discuss/256729/javacpython-binary-search/351188?page=3)
 * [minimize-max-distance-to-gas-station](https://leetcode.com/problems/minimize-max-distance-to-gas-station/)
 * [minimum-number-of-days-to-make-m-bouquets](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/submissions/)
+* [split-array-largest-sum](https://leetcode.com/problems/split-array-largest-sum/)
